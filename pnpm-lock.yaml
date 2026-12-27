@@ -31,6 +31,8 @@ importers:
         specifier: ^6.0.0
         version: 6.0.3
 
+  dist: {}
+
 packages:
 
   '@actions/cache@6.0.0':
@@ -234,8 +236,8 @@ packages:
     resolution: {integrity: sha512-DwmPWeFn+tq7TiyJ2CxezCAirXjFxvaiD03npak3cRjlP9+OjTmSy1EpIrEbh+l6JgUundniloMLDQ/6VTdhLQ==}
     engines: {node: '>=14.0.0'}
 
-  semver@7.7.4:
-    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -273,7 +275,7 @@ snapshots:
       '@azure/core-rest-pipeline': 1.23.0
       '@azure/storage-blob': 12.31.0
       '@protobuf-ts/runtime-rpc': 2.11.1
-      semver: 7.7.4
+      semver: 7.8.6
     transitivePeerDependencies:
       - supports-color
 
@@ -304,7 +306,7 @@ snapshots:
       '@actions/exec': 3.0.0
       '@actions/http-client': 4.0.0
       '@actions/io': 3.0.2
-      semver: 7.7.4
+      semver: 7.8.6
 
   '@azure/abort-controller@2.1.2':
     dependencies:
@@ -523,7 +525,7 @@ snapshots:
 
   path-expression-matcher@1.2.0: {}
 
-  semver@7.7.4: {}
+  semver@7.8.6: {}
 
   strnum@2.2.2: {}
 
